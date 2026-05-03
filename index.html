@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback & Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+    <div class="container">
+        <h1>🍔 Feedback & Contact</h1>
+
+        <!-- Toggle Theme -->
+        <button onclick="toggleTheme()" class="theme-btn">Toggle Mode</button>
+
+        <!-- Form -->
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+
+            <textarea placeholder="Your Feedback..." required></textarea>
+
+            <!-- Rating -->
+            <div class="rating">
+                <span onclick="rate(1)">★</span>
+                <span onclick="rate(2)">★</span>
+                <span onclick="rate(3)">★</span>
+                <span onclick="rate(4)">★</span>
+                <span onclick="rate(5)">★</span>
+            </div>
+
+            <p id="ratingValue">Rating: 0</p>
+
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

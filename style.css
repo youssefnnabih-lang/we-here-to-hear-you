@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    transition: 0.3s;
+}
+
+/* DARK MODE */
+body.dark {
+    background: #111;
+    color: white;
+}
+
+/* LIGHT MODE */
+body.light {
+    background: white;
+    color: black;
+}
+
+.container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* Inputs */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    background: orange;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* Rating Stars */
+.rating span {
+    font-size: 25px;
+    cursor: pointer;
+    color: gray;
+}
+
+.rating span.active {
+    color: orange;
+}
+
+.theme-btn {
+    margin-bottom: 15px;
+}
